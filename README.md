@@ -65,7 +65,7 @@ The architecture pairs dual-microphone **Huber-robust Filtered-x Normalized Leas
 
 Because full multi-hour speech and defence-noise training corpora exceed GitHub's 100 MB single-file limit, sample audio pairs are hosted directly in `audio_samples/` while the full training/evaluation datasets are stored on Google Drive:
 
-* **Full Dataset (Google Drive):** *[Paste your shared Google Drive folder link here]*
+* **Full Dataset (Google Drive):** *https://drive.google.com/drive/folders/1zpG3pJUH-lPrUrzXt6PM-9cHwU5GmmW2?usp=drive_link*
 * **Corpora Referenced:** Clean speech from **CMU ARCTIC** and **MS-SNSD** (Edinburgh VCTK + PTDB-TUG), synthetic multi-class defence noise bank (gunshots, machine gun, artillery, helicopter, missile whine, drones, sirens, armoured vehicles), and held-out **ESC-50** environmental clips.
 * **Automated Download Script:**
   ```bash
